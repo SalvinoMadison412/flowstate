@@ -110,12 +110,33 @@ export function FinalCTA() {
         )}
       >
         <h1 className="font-display text-3xl font-medium leading-[1.1] tracking-tight2 sm:text-5xl">
-          Book a free strategy call.
+          Find the leak that costs you the most.
         </h1>
         <p className="mx-auto mt-5 max-w-lg text-lg text-text-secondary">
-          Tell us what&rsquo;s eating your team&rsquo;s time. We&rsquo;ll show you how a
-          voice agent or an automation could take it on. 30 minutes, no
-          pitch.
+          30 minutes, no pitch. We&rsquo;ll look at where your money is quietly
+          leaking &mdash; demand, lead response, reporting &mdash; and show
+          you the number before you commit to anything. If we can&rsquo;t find a
+          leak worth fixing, we&rsquo;ll say so &mdash; you keep the findings
+          either way.
+        </p>
+
+        <div className="mx-auto mt-8 grid max-w-lg grid-cols-3 gap-3 text-left">
+          {[
+            { n: "1", t: "Diagnostic", b: "We find the leak and hand you the number." },
+            { n: "2", t: "Build", b: "The founder builds the system that closes it." },
+            { n: "3", t: "Handoff", b: "A handoff doc your team can run it by." },
+          ].map((s) => (
+            <div key={s.n}>
+              <span className="font-display text-xl font-medium text-tile-skyInk">
+                {s.n}
+              </span>
+              <p className="mt-1 text-sm font-medium text-tile-skyInk">{s.t}</p>
+              <p className="mt-1 text-xs leading-snug text-tile-skyInk/70">{s.b}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-5 text-xs font-medium uppercase tracking-[0.14em] text-tile-skyInk/70">
+          Replies within one business day
         </p>
 
         {status === "done" ? (
@@ -250,12 +271,29 @@ export function FinalCTA() {
             >
               {status === "submitting" ? "Sending…" : "Request my call"}
             </button>
+            <p className="text-center text-xs text-text-secondary">
+              No pitch, no obligation &mdash; a calendar invite with a Meet
+              link lands in your inbox. Your details go to the founder, not a
+              lead pipeline.
+            </p>
 
             {status === "error" && (
               <p className="text-sm text-text-secondary">
-                Something went wrong. Call +1 (629) 281-8264 or email
-                salvino@flowstateaiagents.com and
-                we&rsquo;ll sort it out.
+                Something went wrong. Call{" "}
+                <a
+                  href="tel:+16292818264"
+                  className="underline underline-offset-4 hover:decoration-accent-ink"
+                >
+                  +1 (629) 281-8264
+                </a>{" "}
+                or email{" "}
+                <a
+                  href="mailto:salvino@flowstateaiagents.com"
+                  className="underline underline-offset-4 hover:decoration-accent-ink"
+                >
+                  salvino@flowstateaiagents.com
+                </a>{" "}
+                and we&rsquo;ll sort it out.
               </p>
             )}
           </form>

@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 // The link preview card shown when the site is shared (LinkedIn, iMessage,
 // WhatsApp, X). Rendered once at build time; nested pages inherit it.
-export const alt = "Flow State: AI voice agents and automations";
+export const alt = "Flow State: applied AI that closes your most expensive leak";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -60,11 +60,11 @@ export default async function OpengraphImage() {
         >
           Flowstate
         </div>
-        <div style={{ display: "flex", marginTop: 28, fontSize: 52, color: "#1b1a18", letterSpacing: "-0.02em" }}>
-          Meet the AI that answers your phone.
+        <div style={{ display: "flex", marginTop: 28, fontSize: 46, color: "#1b1a18", letterSpacing: "-0.02em" }}>
+          Applied AI that closes your most expensive leak.
         </div>
         <div style={{ display: "flex", marginTop: 18, fontSize: 30, color: "#55534e" }}>
-          AI voice agents and automations · flowsstateagents.com
+          Demand capture · lead response · voice agents · flowsstateagents.com
         </div>
       </div>
     ),

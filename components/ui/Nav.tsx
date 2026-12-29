@@ -49,11 +49,11 @@ export function Nav() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <Button href="/contact" variant="outline" size="md" className="hidden sm:inline-flex">
-            Book a call
+          <Button href="/voice-agent" variant="outline" size="md" className="hidden sm:inline-flex">
+            Voice agents
           </Button>
-          <Button href="/voice-agent#demo" variant="filled" size="md">
-            Talk to Maoshi
+          <Button href="/contact" variant="filled" size="md">
+            Book a call
           </Button>
           <button
             type="button"

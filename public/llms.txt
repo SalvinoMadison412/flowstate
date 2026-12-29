@@ -1,10 +1,21 @@
 # Flow State
 
-> Flow State builds AI voice agents, automations and AI workflows run by founder Salvino Madison, with Sherwin Madison on compliance and finance. We help local businesses (salons, spas, med spas, clinics, cafés, boutique hotels, fitness studios) save time and take more bookings with AI voice agents and automations.
+> Flow State is a founder-led applied-AI firm for high-stakes B2B teams, run by Salvino Madison (former S&P Global data analyst) with Sherwin Madison on compliance and finance. We find the one leak in a P&L that AI can actually close — and build the system that ends it. Measured, not assumed.
 
-## Services
-- AI automations and workflows: lead follow-up, booking workflows, reporting and connecting the tools a business already uses.
-- AI voice agents: answer business phones around the clock, take booking requests, hand off to your team. Built for multi-location and high-call-volume businesses. A live demo (Maoshi) is on the homepage.
+## What we do
+- Workflow automation: the processes that eat your team's hours, rebuilt as AI workflows — steady output at a fraction of the labor. We price the result, not the effort.
+- AI-powered demand capture: AI-driven bidding, creative and attribution across Meta/Google ads, SEO and GEO, wired to the CRM so you track cost-per-customer — not cost-per-click.
+- Speed-to-lead and sales automation: every inquiry answered in seconds, qualified and booked, with follow-up sequences and pipeline scoring that run themselves.
+- Self-assembling reporting: live pipelines and dashboards that build the report itself, with analyst-grade checks.
+- AI voice agents: answers, books and qualifies calls. Best fit for multi-location teams (3+ branches) or brands with 6k+ followers. Sample call at /voice-agent.
+- Also on the catalog: customer win-back and retention, support deflection, review and reputation automation, booking and no-show management.
+
+## How we deliver
+- You work with the operator, not an account manager. Every build ships with documentation, a handoff and a service-level commitment.
+- For regulated industries, builds are TCPA- and HIPAA-aware.
+
+## Entry offer
+- A free 30-minute strategy call: we find the leak that costs you the most, and show you the number before you commit to anything.
 
 ## Apps
 - WealthFlow: a privacy-first personal finance app for Android. Bank statement PDFs are read and stored only on the phone. https://www.flowsstateagents.com/apps/wealthflow
@@ -13,8 +24,8 @@
 
 ## Contact
 - Website: https://www.flowsstateagents.com
-- Talk to Maoshi, our live voice agent: https://www.flowsstateagents.com/voice-agent
-- Services: https://www.flowsstateagents.com/services
+- Services and proof points: https://www.flowsstateagents.com/services
+- AI voice agents and a sample call: https://www.flowsstateagents.com/voice-agent
 - About the founder and team: https://www.flowsstateagents.com/about
 - Email: salvino@flowstateaiagents.com
 - Phone: +1 (629) 281-8264

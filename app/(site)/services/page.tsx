@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { Services } from "@/components/sections/Services";
 import { CaseStudy } from "@/components/sections/CaseStudy";
 import { PageCTA } from "@/components/sections/PageCTA";
+import { StickyCTA } from "@/components/sections/StickyCTA";
 
 export const metadata: Metadata = {
-  title: "Services: AI automations and voice agents",
+  title: "Services: demand capture, lead response, voice agents",
   description:
-    "AI automations and AI voice agents for local businesses. Each service stands on its own; hire us for one or both.",
+    "The leaks we close: demand capture with AI-driven ads, SEO and GEO, speed-to-lead automation, self-assembling reporting — and AI voice agents, honestly scoped.",
   alternates: { canonical: "/services" },
 };
 
@@ -15,7 +16,8 @@ export default function ServicesPage() {
     <div>
       <Services />
       <CaseStudy />
-      <PageCTA heading="Want to automate the busywork?" />
+      <PageCTA heading="Ready to find the leak AI can close?" />
+      <StickyCTA />
     </div>
   );
 }

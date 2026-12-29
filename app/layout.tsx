@@ -41,7 +41,7 @@ const ORG_JSON_LD = {
   telephone: "+1-629-281-8264",
   sameAs: ["https://www.instagram.com/flowstate.agents", "https://www.youtube.com/channel/UCSzJ1MweDDLcGezsNY1juLw"],
   description:
-    "Builds AI voice agents, automations and AI workflows for local businesses.",
+    "We find the one leak in your P&L that AI can actually close — and build the system that ends it. Demand capture, lead response, reporting: measured, not assumed.",
   founder: {
     "@type": "Person",
     name: "Salvino Kevin Madison",
@@ -53,25 +53,26 @@ const ORG_JSON_LD = {
     jobTitle: "Compliance & Finance",
     sameAs: "https://www.linkedin.com/in/sherwin-judas-madison-b7b649338/",
   },
-  knowsAbout: ["AI voice agents", "Business automation", "AI workflows"],
+  knowsAbout: ["Applied AI", "Demand capture", "Lead response automation", "AI voice agents", "AI workflows"],
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "Flow State — AI voice agents and automations",
+      "Flow State — Applied AI that closes your most expensive leak",
     template: "%s — Flow State",
   },
   description:
-    "Flow State builds AI voice agents, automations and AI workflows for local businesses. Talk to a live voice agent in your browser.",
+    "We find the one leak in your P&L that AI can actually close — and build the system that ends it. Demand capture, lead response, reporting: measured, not assumed.",
   keywords: [
+    "applied AI agency",
+    "AI demand generation",
+    "AI lead follow-up",
+    "AI customer satisfaction",
     "AI voice agent",
-    "AI receptionist",
     "business automation",
     "AI workflows",
-    "AI phone answering",
-    "AI booking assistant",
   ],
   authors: [{ name: "Flow State" }],
   creator: "Flow State",
@@ -79,16 +80,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: SITE_URL,
-    title: "Flow State — AI voice agents and automations",
+    title: "Flow State — Applied AI that closes your most expensive leak",
     description:
-      "Meet the AI that answers your phone. Talk to a live voice agent, then see the automations that take busywork off your team.",
+      "We find the one leak in your P&L that AI can actually close — demand, lead response, reporting — and build the system that ends it. Measured, not assumed.",
     siteName: "Flow State",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Flow State — AI voice agents and automations",
+    title: "Flow State — Applied AI that closes your most expensive leak",
     description:
-      "Meet the AI that answers your phone.",
+      "We find the one leak in your P&L that AI can actually close — and build the system that ends it.",
   },
   robots: { index: true, follow: true },
   // Transparent mark: dark on light browser chrome, white on dark.
