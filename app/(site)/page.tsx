@@ -3,6 +3,7 @@ import { Explore } from "@/components/sections/Explore";
 import { CaseStudy } from "@/components/sections/CaseStudy";
 import { WhyAI } from "@/components/sections/WhyAI";
 import { PageCTA } from "@/components/sections/PageCTA";
+import { StickyCTA } from "@/components/sections/StickyCTA";
 
 export default function HomePage() {
   return (
@@ -11,7 +12,8 @@ export default function HomePage() {
       <Explore />
       <CaseStudy />
       <WhyAI />
-      <PageCTA />
+      <PageCTA heading="Ready to find the leak that costs you the most?" />
+      <StickyCTA />
     </>
   );
 }

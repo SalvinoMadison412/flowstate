@@ -15,7 +15,7 @@ const COLUMNS = [
     heading: "Services",
     links: [
       { label: "AI Voice Agents", href: "/voice-agent" },
-      { label: "AI Automations", href: "/services#ai-automation" },
+      { label: "Demand capture & lead response", href: "/services#demand-capture" },
     ],
   },
   {
@@ -59,7 +59,9 @@ export function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-text-secondary">
-              Meet the AI that answers your phone.
+              We find the one leak in your P&amp;L that AI can actually
+              close &mdash; and build the system that ends it. Measured,
+              not assumed.
             </p>
             <div className="mt-4 flex flex-col items-start gap-2">
               <a

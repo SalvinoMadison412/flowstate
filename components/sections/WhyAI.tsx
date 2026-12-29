@@ -5,29 +5,30 @@ import { Reveal } from "@/components/ui/Reveal";
 
 const REASONS = [
   {
-    name: "The gap is opening now",
-    text: "Customers expect instant answers and teams that automate move faster. The longer a business waits, the harder it is to catch up.",
+    name: "Demand capture",
+    text: "AI-driven bidding, creative and attribution across Meta, Google, SEO and GEO — wired to your CRM so you track cost-per-customer, not cost-per-click. It&rsquo;s the spend that funds every other build.",
   },
   {
-    name: "Healthier financials",
-    text: "Hours lost to manual work go back into revenue. AI takes the repetitive load, so you grow without adding headcount at the same pace.",
+    name: "Speed-to-lead",
+    text: "An AI layer that answers every inquiry in seconds — qualifies, books and routes to the right human before the lead cools. The first responder wins; the leads that wait are lost.",
   },
   {
-    name: "Workflows that run themselves",
-    text: "Lead follow-up, booking, reporting and data entry run automatically, connected to the tools you already use.",
+    name: "Reports that build themselves",
+    text: "Live pipelines and dashboards that assemble the report itself, with analyst-grade checks. Illustrative: a monthly close that used to take a finance team three days of pull-and-reconcile now assembles overnight from the CRM and ad spend, flagged where it disagrees. (Illustrative scenario, not a client result.)",
   },
   {
-    name: "A better customer experience",
-    text: "Every call answered and every enquiry replied to quickly, at any hour and in the customer's own language.",
+    name: "Measured, not assumed",
+    text: "Every build ships with documentation and a handoff doc your team — or anyone else — can run it by. For regulated industries, builds are TCPA- and HIPAA-aware from day one; BAA on request.",
   },
 ];
 
 export function WhyAI() {
   return (
     <Section id="why-ai">
-      <SectionLabel>Why AI, why now</SectionLabel>
+      <SectionLabel>Where the leaks are</SectionLabel>
       <SectionHeading className="mt-4 max-w-3xl">
-        Businesses that adopt AI today pull ahead tomorrow.
+        Three places where money leaks. The detail on each fix, with worked
+        examples, lives on the services page.
       </SectionHeading>
 
       <Reveal className="mt-10 grid gap-3 sm:grid-cols-2">

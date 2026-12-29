@@ -43,8 +43,10 @@ const PRINCIPLES = [
 ];
 
 const OFFERS = [
-  { href: "/voice-agent", title: "AI Voice Agents", body: "An AI receptionist that answers every call and takes booking requests." },
-  { href: "/services#ai-automation", title: "AI Automations", body: "Workflows that connect your tools and handle the repetitive work." },
+  { href: "/services#workflow-automation", title: "Workflow Automation", body: "The work that eats your team's hours, rebuilt as AI workflows — steady output at a fraction of the labor." },
+  { href: "/services#demand-capture", title: "AI-Powered Demand Capture", body: "AI-driven bidding, creative and attribution across ads, SEO and GEO — wired to your CRM." },
+  { href: "/services#lead-response", title: "Speed-to-Lead & Sales Automation", body: "Every inquiry answered in seconds, qualified and booked — then the follow-up runs itself." },
+  { href: "/services#voice-agents", title: "AI Voice Agents", body: "Answers, books and qualifies calls. Honest scoping: it earns its place at 3+ branches or 6k+ followers." },
 ];
 
 export function About() {
@@ -56,8 +58,8 @@ export function About() {
           Run by a founder who builds the systems, backed by finance and compliance.
         </SectionHeading>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-text-secondary">
-          Flow State is founded and run by Salvino Madison, with Sherwin Madison
-          on compliance and finance. No account managers, no hand-offs
+          Flow State is founded and run by Salvino Madison, with Sherwin
+          Madison on compliance and finance. No account managers, no hand-offs
           &mdash; the person who builds your system is the person who answers
           when you call.
         </p>
@@ -110,8 +112,9 @@ export function About() {
               See what we&apos;re building on Instagram.
             </h2>
             <p className="mt-2 max-w-xl text-sm leading-relaxed text-text-secondary">
-              Automations and AI voice agents for local businesses, posted on our own Flow State
-              account.
+              What we&rsquo;re building &mdash; the systems that close the leaks in
+              demand, lead response and reporting, and the voice agents that answer
+              your phone &mdash; posted on our own Flow State account.
             </p>
           </div>
           <a
@@ -146,8 +149,15 @@ export function About() {
       <Section id="what-we-do">
         <SectionLabel>What we do</SectionLabel>
         <SectionHeading className="mt-4 max-w-2xl">
-          Automation for the busywork. Voice agents for the phones.
+          You work with the operator, not an account manager.
         </SectionHeading>
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-text-secondary">
+          The person who designs your system is the one who builds it &mdash;
+          and every build ships with documentation and a handoff doc, so your
+          team (or anyone else) can run it after we do. For regulated
+          industries, builds are TCPA- and HIPAA-aware from day one; BAA on
+          request.
+        </p>
         <Reveal className="mt-12 grid gap-4 sm:grid-cols-2">
           {OFFERS.map((o) => (
             <Link

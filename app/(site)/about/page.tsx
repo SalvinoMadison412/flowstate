@@ -6,7 +6,7 @@ import { PageCTA } from "@/components/sections/PageCTA";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Flow State is founded and run by Salvino Madison, with Sherwin Madison on compliance and finance. No account managers, no hand-offs.",
+    "Founded and run by a former S&P Global data analyst, with a compliance and finance partner. No account managers: the person who designs your system is the one who builds it.",
   alternates: { canonical: "/about" },
 };
 

@@ -6,7 +6,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { FOUNDERS } from "@/components/sections/About";
 import { Reveal } from "@/components/ui/Reveal";
-import { CallStage } from "@/components/sections/CallStage";
 import { cn } from "@/lib/utils";
 
 // Legal first: after-hours personal-injury intake (inbound only, never outbound to law firms).
@@ -106,26 +105,24 @@ export function VoiceAgent() {
     <Section id="voice-agent">
       <SectionLabel>Voice agents</SectionLabel>
       <h1 className="mt-4 max-w-5xl font-display text-[2.1rem] font-medium leading-[1.05] tracking-display sm:text-5xl lg:text-[64px]">
-        An AI receptionist that answers your firm&apos;s calls 24/7, takes
-        intake, and{" "}
+        An AI receptionist that answers every call, day or night &mdash;
+        books what it can,{" "}
         <span className="text-accent-ink">
-          passes consult requests to your team.
+          and routes the rest to your team.
         </span>
       </h1>
       <div className="mt-8 grid items-end gap-6 lg:grid-cols-[1.4fr_1fr]">
         <p className="max-w-2xl text-lg leading-snug text-text-secondary">
-          It picks up every call, day or night, asks your intake questions, and
-          hands anything urgent or unusual to a person. Try a live one below.
+          It picks up your line, asks your intake questions, and hands anything
+          urgent to a person. Best fit for multi-location teams (3+ branches)
+          or brands with 6k+ followers. Below: a sample call, and how we build
+          one around your operations.
         </p>
         <div className="lg:text-right">
           <Button href="/contact" variant="filled" size="lg" data-track="hero">
-            Get one for your firm →
+            Book a voice agent scoping call →
           </Button>
         </div>
-      </div>
-
-      <div className="mt-12">
-        <CallStage />
       </div>
     </Section>
   );

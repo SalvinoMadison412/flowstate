@@ -5,9 +5,9 @@ import { Integrations } from "@/components/sections/Integrations";
 import { PageCTA } from "@/components/sections/PageCTA";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agents",
+  title: "AI Voice Agents — honestly scoped",
   description:
-    "An AI receptionist that answers your firm's calls 24/7, takes intake and hands urgent calls to your team. Try a live demo intake call in your browser.",
+    "An AI employee that answers your operations' calls 24/7, captures intake and routes priority matters to your team. See a sample call and how we build it for you.",
   alternates: { canonical: "/voice-agent" },
 };
 
@@ -18,7 +18,7 @@ export default function VoiceAgentPage() {
       <Integrations />
       <VoiceAgentDetails />
       <Guarantee />
-      <PageCTA heading="Want an intake line like this for your firm?" />
+      <PageCTA heading="A phone line that answers, books and qualifies?" />
     </div>
   );
 }

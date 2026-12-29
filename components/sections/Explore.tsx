@@ -4,29 +4,20 @@ import { Section, SectionLabel } from "@/components/ui/Section";
 
 const PAGES = [
   {
-    href: "/voice-agent",
-    kicker: "Voice agents",
+    href: "/services",
+    kicker: "Where the money leaks",
     tile: "bg-tile-sky text-tile-skyInk",
     pill: "bg-text-primary",
-    accent: true,
-    title: "Meet Maoshi",
-    body: "See how an AI receptionist answers every call, and talk to one live.",
+    title: "Where the leaks are",
+    body: "Where demand, lead response and reporting are quietly losing you money — and the mechanism that closes each one. Worked examples on every build.",
   },
   {
-    href: "/services",
-    kicker: "Automation",
+    href: "/voice-agent",
+    kicker: "Voice",
     tile: "bg-tile-peach text-tile-peachInk",
     pill: "bg-tile-peachInk",
-    title: "AI automations & workflows",
-    body: "Workflows that connect your tools and take the repetitive work off your team.",
-  },
-  {
-    href: "/about",
-    kicker: "Who we are",
-    tile: "bg-tile-lime text-tile-limeInk",
-    pill: "bg-tile-limeInk",
-    title: "One founder, no hand-offs",
-    body: "The people who build your system are the people who answer when you call.",
+    title: "AI voice agents",
+    body: "An agent that answers, books and qualifies calls, day or night. Honest scoping: it earns its place at real call volume — 3+ branches or 6k+ followers.",
   },
 ];
 
@@ -61,13 +52,7 @@ export function Explore() {
               </span>
             </div>
             <h3 className="mt-10 max-w-3xl font-display text-4xl font-medium leading-none tracking-display sm:text-5xl lg:text-[64px]">
-              {p.accent ? (
-                <>
-                  Meet <span className="text-accent-ink">Maoshi</span>
-                </>
-              ) : (
-                p.title
-              )}
+              {p.title}
             </h3>
             <p className="mb-10 mt-4 max-w-xl text-lg leading-snug">{p.body}</p>
             <span className="mt-auto inline-flex w-fit items-center gap-2 rounded-btn bg-bg px-4 py-2 text-sm font-medium">

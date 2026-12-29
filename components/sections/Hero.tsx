@@ -1,19 +1,8 @@
 "use client";
 
 import { Button } from "@/components/ui/Button";
-import { EndCallButton } from "@/components/ui/EndCallButton";
-import { useVoiceCall } from "@/lib/useVoiceCall";
-
-const STATUS_COPY = {
-  idle: "Tap the button and allow your mic, then say hello.",
-  connecting: "Connecting to Maoshi…",
-  live: "Live. Maoshi is listening. Say hello.",
-  error: "",
-} as const;
 
 export function Hero() {
-  const { status, error, toggle } = useVoiceCall();
-
   return (
     <section id="top" className="px-[5vw] pb-16 pt-8">
       {/* Panel runs the full width (Clay-style); content stays at max-w-site inside it. */}
@@ -66,44 +55,45 @@ export function Hero() {
             <div className="mt-14 grid items-end gap-8 lg:mt-0">
               <div>
                 <p className="reveal-up text-xs font-medium uppercase tracking-[0.18em] text-tile-skyInk">
-                  AI voice agents &nbsp;&middot;&nbsp; AI automation
+                  Applied AI &nbsp;&middot;&nbsp; Founders, not account managers
                 </p>
                 <h1
                   className="reveal-up mt-4 font-display text-[2.6rem] font-[575] leading-none tracking-display text-tile-skyInk sm:text-6xl lg:text-[72px]"
                   style={{ animationDelay: "0.06s" }}
                 >
-                  Meet the AI that{" "}
-                  <span className="text-accent-ink">answers your phone.</span>
+                  We find the one leak in your P&amp;L that AI can{" "}
+                  <span className="text-accent-ink">actually close.</span>
                 </h1>
               </div>
               <div className="reveal-up" style={{ animationDelay: "0.13s" }}>
                 <p className="max-w-xl text-lg leading-snug text-tile-skyInk">
-                  Flow State builds voice agents and AI workflows that handle
-                  your calls, follow-ups and busywork, so your team can focus on
-                  customers.
+                  A founder-led applied-AI firm for high-stakes B2B teams
+                  &mdash; run by a former S&amp;P Global data analyst who
+                  measures before he builds. We start where the money enters
+                  &mdash; demand, lead response, reporting &mdash; and
+                  instrument it from day one. You leave with one measured
+                  result you can point to, not a transformation program.
+                  Measured, not assumed.
                 </p>
-                <div className="mt-6 flex flex-wrap gap-2">
-                  {status === "live" || status === "connecting" ? (
-                    <EndCallButton />
-                  ) : (
-                    <Button variant="filled" size="lg" onClick={toggle}>
-                      Talk to Maoshi, live →
-                    </Button>
-                  )}
+                <p className="mt-4 max-w-xl text-sm leading-relaxed text-tile-skyInk">
+                  Bidding, creative and attribution across Meta, Google, SEO
+                  and GEO &mdash; wired to your CRM: cost-per-customer, not
+                  cost-per-click.
+                </p>
+                <div className="mt-6 flex flex-wrap items-center gap-4">
                   <Button href="/contact" variant="accent" size="lg">
-                    Book a strategy call →
+                    Find your most expensive leak →
                   </Button>
+                  <a
+                    href="/services"
+                    className="text-sm font-medium underline underline-offset-4 decoration-border-subtle hover:decoration-accent-ink"
+                  >
+                    See how the builds work
+                  </a>
                 </div>
-                <p
-                  role="status"
-                  aria-live="polite"
-                  className="mt-4 text-xs text-tile-skyInk"
-                >
-                  {status === "error" ? (
-                    <span className="text-red-700">{error}</span>
-                  ) : (
-                    STATUS_COPY[status]
-                  )}
+                <p className="mt-5 text-xs font-medium uppercase tracking-[0.14em] text-tile-skyInk/70">
+                  Ex-S&amp;P Global analyst &middot; Chartered accountant on
+                  compliance &middot; No account managers
                 </p>
               </div>
             </div>
