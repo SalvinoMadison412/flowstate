@@ -64,7 +64,7 @@ export default async function OpengraphImage() {
           Applied AI that closes your most expensive leak.
         </div>
         <div style={{ display: "flex", marginTop: 18, fontSize: 30, color: "#55534e" }}>
-          Demand capture · lead response · voice agents · flowsstateagents.com
+          Workflow automation · lead response · voice agents · flowsstateagents.com
         </div>
       </div>
     ),

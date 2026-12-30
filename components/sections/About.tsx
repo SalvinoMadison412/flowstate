@@ -44,7 +44,6 @@ const PRINCIPLES = [
 
 const OFFERS = [
   { href: "/services#workflow-automation", title: "Workflow Automation", body: "The work that eats your team's hours, rebuilt as AI workflows — steady output at a fraction of the labor." },
-  { href: "/services#demand-capture", title: "AI-Powered Demand Capture", body: "AI-driven bidding, creative and attribution across ads, SEO and GEO — wired to your CRM." },
   { href: "/services#lead-response", title: "Speed-to-Lead & Sales Automation", body: "Every inquiry answered in seconds, qualified and booked — then the follow-up runs itself." },
   { href: "/services#voice-agents", title: "AI Voice Agents", body: "Answers, books and qualifies calls. Honest scoping: it earns its place at 3+ branches or 6k+ followers." },
 ];
@@ -112,9 +111,10 @@ export function About() {
               See what we&apos;re building on Instagram.
             </h2>
             <p className="mt-2 max-w-xl text-sm leading-relaxed text-text-secondary">
-              What we&rsquo;re building &mdash; the systems that close the leaks in
-              demand, lead response and reporting, and the voice agents that answer
-              your phone &mdash; posted on our own Flow State account.
+              What we&rsquo;re building &mdash; the agents and automation
+              workflows that close the leaks in ops, lead response and
+              reporting, and the voice agents that answer your phone &mdash;
+              posted on our own Flow State account.
             </p>
           </div>
           <a

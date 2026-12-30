@@ -5,8 +5,8 @@ import { Reveal } from "@/components/ui/Reveal";
 
 const REASONS = [
   {
-    name: "Demand capture",
-    text: "AI-driven bidding, creative and attribution across Meta, Google, SEO and GEO — wired to your CRM so you track cost-per-customer, not cost-per-click. It&rsquo;s the spend that funds every other build.",
+    name: "Workflow automation",
+    text: "The processes that eat your team&rsquo;s hours, rebuilt as AI workflows that run without a human in the loop. Output holds steady while the labor behind it drops to a fraction.",
   },
   {
     name: "Speed-to-lead",

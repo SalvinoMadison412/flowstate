@@ -5,7 +5,6 @@ import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 import {
   IconBroadcast,
-  IconLoop,
   IconPencil,
   IconCheck,
   IconArrowRight,
@@ -40,25 +39,6 @@ const SERVICES: Service[] = [
       "We price the result, not the effort: if a workflow doesn't cut hours and cost, it isn't shipped.",
     cta: { label: "Recover your team's hours", href: "/contact" },
     Icon: IconPencil,
-  },
-  {
-    id: "demand-capture",
-    kicker: "Demand",
-    title: "AI-Powered Demand Capture",
-    positioning:
-      "Your spend should buy pipeline, not impressions. We run AI-driven bidding, creative and attribution across Meta, Google, SEO and GEO, wired to your CRM so you track cost-per-customer — not cost-per-click.",
-    covers: [
-      "AI bidding and creative optimisation across Meta and Google",
-      "SEO and GEO: where customers search, and where AI answers get your name",
-      "Attribution that follows the customer to the CRM, not the click",
-      "Cost-per-customer reporting, assembled automatically",
-      "Spend redirected to the regions, offers and angles that actually convert",
-      "Illustrative: a 3-location service brand cut cost-per-qualified-lead by redirecting spend to what converted — not what looked good in the dashboard. (Illustrative scenario, not a client result.)",
-    ],
-    differentiator:
-      "Applied, not ad hoc: every campaign is wired to the numbers you actually track, by a former S&P Global data analyst who measures before he builds.",
-    cta: { label: "Find where your spend leaks", href: "/contact" },
-    Icon: IconLoop,
   },
   {
     id: "lead-response",
@@ -114,9 +94,8 @@ export function Services() {
         The catalog grows with every engagement.
       </SectionHeading>
       <p className="mt-5 max-w-2xl text-lg text-text-secondary">
-        From the workflows that cut manpower to a fraction, to the demand that
-        funds everything &mdash; each service stands on its own. Either way,
-        you work with the people who build it.
+        AI agents and automation workflows &mdash; each stands on its own.
+        Either way, you work with the people who build it.
       </p>
 
       <div className="mt-14 flex flex-col gap-4">

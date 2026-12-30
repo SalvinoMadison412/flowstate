@@ -5,9 +5,9 @@ import { PageCTA } from "@/components/sections/PageCTA";
 import { StickyCTA } from "@/components/sections/StickyCTA";
 
 export const metadata: Metadata = {
-  title: "Services: demand capture, lead response, voice agents",
+  title: "Services: workflow automation, lead response, voice agents",
   description:
-    "The leaks we close: demand capture with AI-driven ads, SEO and GEO, speed-to-lead automation, self-assembling reporting — and AI voice agents, honestly scoped.",
+    "The leaks we close: AI workflow automation that cuts manpower to a fraction, speed-to-lead and sales automation, self-assembling reporting — and AI voice agents, honestly scoped.",
   alternates: { canonical: "/services" },
 };
 

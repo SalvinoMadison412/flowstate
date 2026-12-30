@@ -114,7 +114,7 @@ export function FinalCTA() {
         </h1>
         <p className="mx-auto mt-5 max-w-lg text-lg text-text-secondary">
           30 minutes, no pitch. We&rsquo;ll look at where your money is quietly
-          leaking &mdash; demand, lead response, reporting &mdash; and show
+          leaking &mdash; ops, lead response, reporting &mdash; and show
           you the number before you commit to anything. If we can&rsquo;t find a
           leak worth fixing, we&rsquo;ll say so &mdash; you keep the findings
           either way.

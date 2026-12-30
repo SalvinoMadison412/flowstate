@@ -69,16 +69,17 @@ export function Hero() {
                 <p className="max-w-xl text-lg leading-snug text-tile-skyInk">
                   A founder-led applied-AI firm for high-stakes B2B teams
                   &mdash; run by a former S&amp;P Global data analyst who
-                  measures before he builds. We start where the money enters
-                  &mdash; demand, lead response, reporting &mdash; and
-                  instrument it from day one. You leave with one measured
-                  result you can point to, not a transformation program.
-                  Measured, not assumed.
+                  measures before he builds. We build the agents and
+                  automation workflows that take the repetitive work off your
+                  team &mdash; lead response, operations, reporting &mdash; and
+                  instrument the result from day one. You leave with one
+                  measured number you can point to, not a transformation
+                  program. Measured, not assumed.
                 </p>
                 <p className="mt-4 max-w-xl text-sm leading-relaxed text-tile-skyInk">
-                  Bidding, creative and attribution across Meta, Google, SEO
-                  and GEO &mdash; wired to your CRM: cost-per-customer, not
-                  cost-per-click.
+                  Workflows that run without a human in the loop, agents that
+                  answer every call, and reports that build themselves
+                  &mdash; wired to the numbers you actually track.
                 </p>
                 <div className="mt-6 flex flex-wrap items-center gap-4">
                   <Button href="/contact" variant="accent" size="lg">
