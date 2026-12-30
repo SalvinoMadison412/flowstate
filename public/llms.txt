@@ -3,8 +3,7 @@
 > Flow State is a founder-led applied-AI firm for high-stakes B2B teams, run by Salvino Madison (former S&P Global data analyst) with Sherwin Madison on compliance and finance. We find the one leak in a P&L that AI can actually close — and build the system that ends it. Measured, not assumed.
 
 ## What we do
-- Workflow automation: the processes that eat your team's hours, rebuilt as AI workflows — steady output at a fraction of the labor. We price the result, not the effort.
-- AI-powered demand capture: AI-driven bidding, creative and attribution across Meta/Google ads, SEO and GEO, wired to the CRM so you track cost-per-customer — not cost-per-click.
+- Workflow automation: the processes that eat your team's hours, rebuilt as AI workflows that run without a human in the loop — steady output at a fraction of the labor. We price the result, not the effort.
 - Speed-to-lead and sales automation: every inquiry answered in seconds, qualified and booked, with follow-up sequences and pipeline scoring that run themselves.
 - Self-assembling reporting: live pipelines and dashboards that build the report itself, with analyst-grade checks.
 - AI voice agents: answers, books and qualifies calls. Best fit for multi-location teams (3+ branches) or brands with 6k+ followers. Sample call at /voice-agent.

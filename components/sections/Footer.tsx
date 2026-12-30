@@ -15,7 +15,7 @@ const COLUMNS = [
     heading: "Services",
     links: [
       { label: "AI Voice Agents", href: "/voice-agent" },
-      { label: "Demand capture & lead response", href: "/services#demand-capture" },
+      { label: "Workflow automation & lead response", href: "/services#workflow-automation" },
     ],
   },
   {

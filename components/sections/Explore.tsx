@@ -9,7 +9,7 @@ const PAGES = [
     tile: "bg-tile-sky text-tile-skyInk",
     pill: "bg-text-primary",
     title: "Where the leaks are",
-    body: "Where demand, lead response and reporting are quietly losing you money — and the mechanism that closes each one. Worked examples on every build.",
+    body: "Where ops, lead response and reporting are quietly losing you money — and the agents and workflows that close each one. Worked examples on every build.",
   },
   {
     href: "/voice-agent",

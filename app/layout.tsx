@@ -41,7 +41,7 @@ const ORG_JSON_LD = {
   telephone: "+1-629-281-8264",
   sameAs: ["https://www.instagram.com/flowstate.agents", "https://www.youtube.com/channel/UCSzJ1MweDDLcGezsNY1juLw"],
   description:
-    "We find the one leak in your P&L that AI can actually close — and build the system that ends it. Demand capture, lead response, reporting: measured, not assumed.",
+    "We find the one leak in your P&L that AI can actually close — and build the system that ends it. Agents and automation workflows: measured, not assumed.",
   founder: {
     "@type": "Person",
     name: "Salvino Kevin Madison",
@@ -53,7 +53,7 @@ const ORG_JSON_LD = {
     jobTitle: "Compliance & Finance",
     sameAs: "https://www.linkedin.com/in/sherwin-judas-madison-b7b649338/",
   },
-  knowsAbout: ["Applied AI", "Demand capture", "Lead response automation", "AI voice agents", "AI workflows"],
+  knowsAbout: ["Applied AI", "AI voice agents", "Automation workflows", "Lead response automation", "AI workflows"],
 };
 
 export const metadata: Metadata = {
@@ -64,13 +64,13 @@ export const metadata: Metadata = {
     template: "%s — Flow State",
   },
   description:
-    "We find the one leak in your P&L that AI can actually close — and build the system that ends it. Demand capture, lead response, reporting: measured, not assumed.",
+    "We find the one leak in your P&L that AI can actually close — and build the system that ends it. Agents and automation workflows: measured, not assumed.",
   keywords: [
     "applied AI agency",
-    "AI demand generation",
-    "AI lead follow-up",
-    "AI customer satisfaction",
     "AI voice agent",
+    "AI agents for business",
+    "AI automation workflows",
+    "AI lead follow-up",
     "business automation",
     "AI workflows",
   ],
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: "Flow State — Applied AI that closes your most expensive leak",
     description:
-      "We find the one leak in your P&L that AI can actually close — demand, lead response, reporting — and build the system that ends it. Measured, not assumed.",
+      "We find the one leak in your P&L that AI can actually close — agents and automation workflows — and build the system that ends it. Measured, not assumed.",
     siteName: "Flow State",
   },
   twitter: {
